@@ -1,0 +1,31 @@
+<html>
+    <head>
+
+    </head>
+    <body>
+       
+        <h1>Array</h1>
+        <script>
+      
+
+            let fruit=["ส้มโอ","มะม่วง","ทุเรียน","เเตงโม","มะพร้าว"];
+            let price=[80,50,159,60,20];
+            let unit=["ลูก","โล","โล","ลูก","ลูก"];
+            let qty=[5,3,4,8,7];
+            let total=[];
+            let sum =0;
+            document.write("<table border=1><tr><th>ผลไม้</th><th>ราคา</th><th>จำนวน</th><th>ราคารวม</th></tr>");
+            for(i=0;i<5;i++){
+                total[i]=price[i]*qty[i];
+                sum+=total[i];
+                document.write("<tr><td><img src='img/",i,".jpg'width=120></td><td>",price[i],"</td><td>",qty[i],"</td><td>",total[i],"</td></tr>");
+
+                
+            }
+            document.write("รวมทั้งหมด",sum,"บาท");
+           
+            document.write("</table>")
+            
+        </script>
+    </body>
+</html>
